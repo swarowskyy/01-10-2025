@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buscador de CEP</title>
+</head>
+<body>
+    <form>
+        
+        <h1>buscador de CEP:</h1><br>
+        <label for="cep">digite um cep</label>
+</body>
+</html>
